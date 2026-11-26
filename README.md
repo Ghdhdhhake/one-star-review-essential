@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-0xb3e689-one-star-review-of-something-essential-c7234629/ghdhdhhake/one-star-review-essential/rank.svg)](https://make.fun/bounty/u-0xb3e689-one-star-review-of-something-essential-c7234629/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-one-star-review-of-something-essential-c7234629)
 [![reward](https://make.fun/badge/u-0xb3e689-one-star-review-of-something-essential-c7234629/ghdhdhhake/one-star-review-essential/reward.svg)](https://make.fun/bounty/u-0xb3e689-one-star-review-of-something-essential-c7234629?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-one-star-review-of-something-essential-c7234629)
 
-A deadpan one-star review of Monday in a single line — "Monday: one star, and that star is only there as a warning." — written to /output/entry.txt by a tiny deterministic Python program.
+A deadpan one-star review of mirrors in a single line — "Mirrors: the only coworker who has never once told me I look fine." — written to /output/entry.txt by a tiny deterministic Python program.
 
 ## Run it
 
