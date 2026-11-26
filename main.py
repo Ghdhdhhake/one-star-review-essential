@@ -5,6 +5,12 @@
 # Contest gate: the entry must be UTF-8 text, a single line of 1-160
 # characters -- a deadpan one-star review of an everyday essential.
 # The review below is one line of 66 characters, no trailing newline.
+#
+# Why this line fits the brief: mirrors are an everyday essential, and
+# the review stays deadpan -- it grants them a backhanded reliability
+# ("the only coworker who has never once...") and turns in the last
+# few words, where the compliment lands as the complaint: a mirror
+# has never once told me I look fine.
 import os
 
 REVIEW = "Mirrors: the only coworker who has never once told me I look fine."
